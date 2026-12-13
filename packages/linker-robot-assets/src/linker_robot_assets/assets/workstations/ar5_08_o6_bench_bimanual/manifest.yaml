@@ -1,0 +1,141 @@
+schema_version: 1
+name: ar5_08_o6_bench_bimanual
+composer_version: 0.1.0
+recipe_sha256: 6a212e1592163ca14b50293ce01c4fb88babcc36537941029fccc0045cca37db
+components:
+  base:
+    name: bases/bench_table
+    variant: default
+    sha256: 7f86d9cb0ca2c334a24c91a4c8aa078d780155101947c985583c343c4cf1685b
+  arm_left:
+    name: arms/ar5_08
+    variant: left
+    sha256: 71220a669aa3a2c75f43b1b2d1de15890678116a48b4c63e63d7ee56f36f4d53
+  arm_right:
+    name: arms/ar5_08
+    variant: right
+    sha256: 8f7bb4f3cf4347e77bc953da7e2fd5baac06bfb5f55ea66e5ad0c49b5434b01a
+  hand_left:
+    name: hands/linkerhand_o6
+    variant: left
+    sha256: 0544e93dda920cb765cec24a33593eab67b243bd5f946e3f97fa9adeaae37ef4
+  hand_right:
+    name: hands/linkerhand_o6
+    variant: right
+    sha256: d1edceccabf65b41911e1dc882b2d058001f1af2222800654b9c0068cad05136
+artifacts:
+  urdf: workstation.urdf
+  mjcf: workstation.xml
+  urdf_sha256: c52e3cf9b230630e3854525d6127fc1e4407f17def7ad178cd40fe624972f32c
+  mjcf_sha256: 2e4765784c1402199524a267789ed6816b17ceca74ba500439b37efd7fa15c88
+joints:
+  base: []
+  arm_left:
+  - arm_left_AR5_5_08L_W4C4A6_joint_1
+  - arm_left_AR5_5_08L_W4C4A6_joint_2
+  - arm_left_AR5_5_08L_W4C4A6_joint_3
+  - arm_left_AR5_5_08L_W4C4A6_joint_4
+  - arm_left_AR5_5_08L_W4C4A6_joint_5
+  - arm_left_AR5_5_08L_W4C4A6_joint_6
+  - arm_left_AR5_5_08L_W4C4A6_joint_7
+  arm_right:
+  - arm_right_AR5_5_08R_W4C4A6_joint_1
+  - arm_right_AR5_5_08R_W4C4A6_joint_2
+  - arm_right_AR5_5_08R_W4C4A6_joint_3
+  - arm_right_AR5_5_08R_W4C4A6_joint_4
+  - arm_right_AR5_5_08R_W4C4A6_joint_5
+  - arm_right_AR5_5_08R_W4C4A6_joint_6
+  - arm_right_AR5_5_08R_W4C4A6_joint_7
+  hand_left:
+  - hand_left_lh_thumb_cmc_yaw
+  - hand_left_lh_thumb_cmc_pitch
+  - hand_left_lh_index_mcp_pitch
+  - hand_left_lh_middle_mcp_pitch
+  - hand_left_lh_ring_mcp_pitch
+  - hand_left_lh_pinky_mcp_pitch
+  hand_right:
+  - hand_right_rh_thumb_cmc_yaw
+  - hand_right_rh_thumb_cmc_pitch
+  - hand_right_rh_index_mcp_pitch
+  - hand_right_rh_middle_mcp_pitch
+  - hand_right_rh_ring_mcp_pitch
+  - hand_right_rh_pinky_mcp_pitch
+mimic_joints:
+  base: []
+  arm_left: []
+  arm_right: []
+  hand_left:
+  - hand_left_lh_thumb_ip
+  - hand_left_lh_index_dip
+  - hand_left_lh_middle_dip
+  - hand_left_lh_ring_dip
+  - hand_left_lh_pinky_dip
+  hand_right:
+  - hand_right_rh_thumb_ip
+  - hand_right_rh_index_dip
+  - hand_right_rh_middle_dip
+  - hand_right_rh_ring_dip
+  - hand_right_rh_pinky_dip
+frames:
+  base:arm_left_mount: base_workstation_arm_left_mount
+  base:arm_right_mount: base_workstation_arm_right_mount
+  base:camera_mount: base_camera_base_link
+  arm_left:base_mount: arm_left_AR5_5_08L_W4C4A6_base
+  arm_left:tool0: arm_left_AR5_5_08L_W4C4A6_tcp
+  arm_right:base_mount: arm_right_AR5_5_08R_W4C4A6_base
+  arm_right:tool0: arm_right_AR5_5_08R_W4C4A6_tcp
+  hand_left:wrist_mount: hand_left_lh_hand_base_link
+  hand_right:wrist_mount: hand_right_rh_hand_base_link
+ee_link: arm_left_AR5_5_08L_W4C4A6_tcp
+ee_links:
+  arm_left: arm_left_AR5_5_08L_W4C4A6_tcp
+  arm_right: arm_right_AR5_5_08R_W4C4A6_tcp
+base_link: base_workstation_link
+default_gains:
+  arm_left:
+    stiffness: 1000.0
+    damping: 4.0
+  arm_right:
+    stiffness: 1000.0
+    damping: 4.0
+  hand_left:
+    stiffness: 200.0
+    damping: 4.0
+  hand_right:
+    stiffness: 200.0
+    damping: 4.0
+gain_profiles:
+  arm_left:
+    default:
+      stiffness: 1000.0
+      damping: 4.0
+    joint:
+      stiffness: 1000.0
+      damping: 4.0
+    osc:
+      stiffness: 150.0
+      damping: 8.0
+  arm_right:
+    default:
+      stiffness: 1000.0
+      damping: 4.0
+    joint:
+      stiffness: 1000.0
+      damping: 4.0
+    osc:
+      stiffness: 150.0
+      damping: 8.0
+  hand_left:
+    default:
+      stiffness: 200.0
+      damping: 4.0
+    joint:
+      stiffness: 200.0
+      damping: 4.0
+  hand_right:
+    default:
+      stiffness: 200.0
+      damping: 4.0
+    joint:
+      stiffness: 200.0
+      damping: 4.0

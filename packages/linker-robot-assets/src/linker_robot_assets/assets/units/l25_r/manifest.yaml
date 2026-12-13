@@ -1,0 +1,56 @@
+schema_version: 1
+name: l25_r
+composer_version: 0.1.0
+recipe_sha256: 0dd781a77d895a9b0682d79f60c3c9d2706406fe8f24873dbd21f5f6aeba150f
+components:
+  hand:
+    name: hands/linkerhand_l25
+    variant: right
+    sha256: 333fce941701b069b97bb5805f128e778c54b524c6dcd72531d8bd2d7822fd62
+artifacts:
+  urdf: workstation.urdf
+  mjcf: workstation.xml
+  urdf_sha256: ce9a344c85933227015cb12a6b97edfb81119c4b614db347d866e872b8c9de7d
+  mjcf_sha256: c5a89c7011379493f04e2e1da65154cd8740b2a9c4531ba93e8815884dd8a065
+joints:
+  hand:
+  - hand_rh_thumb_cmc_roll
+  - hand_rh_thumb_cmc_yaw
+  - hand_rh_thumb_cmc_pitch
+  - hand_rh_thumb_mcp
+  - hand_rh_index_mcp_roll
+  - hand_rh_index_mcp_pitch
+  - hand_rh_index_pip
+  - hand_rh_middle_mcp_roll
+  - hand_rh_middle_mcp_pitch
+  - hand_rh_middle_pip
+  - hand_rh_ring_mcp_roll
+  - hand_rh_ring_mcp_pitch
+  - hand_rh_ring_pip
+  - hand_rh_pinky_mcp_roll
+  - hand_rh_pinky_mcp_pitch
+  - hand_rh_pinky_pip
+mimic_joints:
+  hand:
+  - hand_rh_thumb_dip
+  - hand_rh_index_dip
+  - hand_rh_middle_dip
+  - hand_rh_ring_dip
+  - hand_rh_pinky_dip
+frames:
+  hand:wrist_mount: hand_rh_hand_base_link
+ee_link: ''
+ee_links: {}
+base_link: hand_rh_hand_base_link
+default_gains:
+  hand:
+    stiffness: 200.0
+    damping: 4.0
+gain_profiles:
+  hand:
+    default:
+      stiffness: 200.0
+      damping: 4.0
+    joint:
+      stiffness: 200.0
+      damping: 4.0

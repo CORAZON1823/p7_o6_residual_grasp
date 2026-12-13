@@ -1,0 +1,7 @@
+-e ./packages/linker-robot-assets
+-e .[sim,dev]
+numpy==2.4.6
+viser[urdf]==1.1.1
+matplotlib==3.11.2
+pillow==13.0.0
+imageio-ffmpeg==0.8.2

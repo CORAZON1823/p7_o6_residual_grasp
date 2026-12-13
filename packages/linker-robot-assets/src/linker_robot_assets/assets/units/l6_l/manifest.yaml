@@ -1,0 +1,46 @@
+schema_version: 1
+name: l6_l
+composer_version: 0.1.0
+recipe_sha256: ce3a53fba1edf8d78034226703aae45cf6f9e94b5824f3137c7db362e5d6480f
+components:
+  hand:
+    name: hands/linkerhand_l6
+    variant: left
+    sha256: e87b104a7b1854e7ef941e525780cedc24ee3aeda1ce13d84d9fb817af66d2ad
+artifacts:
+  urdf: workstation.urdf
+  mjcf: workstation.xml
+  urdf_sha256: de489c29c1d200762b2884b48246da59472e728a3afe987c487c80b5b2163cfa
+  mjcf_sha256: abadd974aed1404683912c0cdd22e00e7039a42bc3cb84e9e5059f7126771832
+joints:
+  hand:
+  - hand_lh_thumb_cmc_roll
+  - hand_lh_thumb_cmc_pitch
+  - hand_lh_index_mcp_pitch
+  - hand_lh_middle_mcp_pitch
+  - hand_lh_ring_mcp_pitch
+  - hand_lh_pinky_mcp_pitch
+mimic_joints:
+  hand:
+  - hand_lh_thumb_dip
+  - hand_lh_index_dip
+  - hand_lh_middle_dip
+  - hand_lh_ring_dip
+  - hand_lh_pinky_dip
+frames:
+  hand:wrist_mount: hand_lh_hand_base_link
+ee_link: ''
+ee_links: {}
+base_link: hand_lh_hand_base_link
+default_gains:
+  hand:
+    stiffness: 20.0
+    damping: 2.0
+gain_profiles:
+  hand:
+    default:
+      stiffness: 20.0
+      damping: 2.0
+    joint:
+      stiffness: 20.0
+      damping: 2.0

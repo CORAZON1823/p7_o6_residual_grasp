@@ -1,0 +1,190 @@
+{
+  "schema_version": 1,
+  "robot": "p7_i1_o6_bimanual",
+  "qpos_units": "radian",
+  "qpos_order": [
+    "arm_left_L1_Joint",
+    "arm_left_L2_Joint",
+    "arm_left_L3_Joint",
+    "arm_left_L4_Joint",
+    "arm_left_L5_Joint",
+    "arm_left_L6_Joint",
+    "arm_left_L7_Joint",
+    "arm_right_R1_Joint",
+    "arm_right_R2_Joint",
+    "arm_right_R3_Joint",
+    "arm_right_R4_Joint",
+    "arm_right_R5_Joint",
+    "arm_right_R6_Joint",
+    "arm_right_R7_Joint",
+    "hand_left_lh_thumb_cmc_yaw",
+    "hand_left_lh_thumb_cmc_pitch",
+    "hand_left_lh_index_mcp_pitch",
+    "hand_left_lh_middle_mcp_pitch",
+    "hand_left_lh_ring_mcp_pitch",
+    "hand_left_lh_pinky_mcp_pitch",
+    "hand_right_rh_thumb_cmc_yaw",
+    "hand_right_rh_thumb_cmc_pitch",
+    "hand_right_rh_index_mcp_pitch",
+    "hand_right_rh_middle_mcp_pitch",
+    "hand_right_rh_ring_mcp_pitch",
+    "hand_right_rh_pinky_mcp_pitch"
+  ],
+  "fps": 30.0,
+  "substeps_per_frame": 30,
+  "mujoco_timestep": 0.0011111111111111111,
+  "telemetry": {
+    "object_pose": "xyz_wxyz",
+    "object_velocity": "linear_xyz_angular_xyz",
+    "hand_object_contacts": "left_count_right_count",
+    "hand_normal_force": "left_N_right_N"
+  },
+  "episode": "prior",
+  "source": "mujoco_contact_grasp",
+  "frame_count": 391,
+  "duration_s": 13,
+  "physics": {
+    "box_mass_kg": 0.25,
+    "finger_slide_friction": 1.5,
+    "finger_squeeze_overdrive_rad": 0.12,
+    "contact_solver": "Newton",
+    "friction_cone": "elliptic",
+    "friction_to_normal_impratio": 10.0,
+    "noslip_iterations": 2,
+    "box_pose_is_never_kinematically_assigned": true,
+    "robot_starts_and_ends_at_zero": false
+  },
+  "keyframes": [
+    {
+      "time_s": 0.0,
+      "label": "side_clearance_hold"
+    },
+    {
+      "time_s": 0.3333333333333339,
+      "label": "side_inward_01"
+    },
+    {
+      "time_s": 0.6666666666666661,
+      "label": "side_inward_02"
+    },
+    {
+      "time_s": 1.0,
+      "label": "side_inward_03"
+    },
+    {
+      "time_s": 1.333333333333334,
+      "label": "side_inward_04"
+    },
+    {
+      "time_s": 1.666666666666666,
+      "label": "side_inward_05"
+    },
+    {
+      "time_s": 2.0,
+      "label": "side_inward_06"
+    },
+    {
+      "time_s": 3.0,
+      "label": "pregrasp_hold"
+    },
+    {
+      "time_s": 3.333333333333334,
+      "label": "grasp_approach_01"
+    },
+    {
+      "time_s": 3.666666666666666,
+      "label": "grasp_approach_02"
+    },
+    {
+      "time_s": 4.0,
+      "label": "grasp_approach_03"
+    },
+    {
+      "time_s": 4.333333333333334,
+      "label": "grasp_approach_04"
+    },
+    {
+      "time_s": 4.666666666666666,
+      "label": "grasp_approach_05"
+    },
+    {
+      "time_s": 5.0,
+      "label": "grasp_approach_06"
+    },
+    {
+      "time_s": 6.0,
+      "label": "approach_hold"
+    },
+    {
+      "time_s": 8.0,
+      "label": "close_and_squeeze"
+    },
+    {
+      "time_s": 10.0,
+      "label": "grasp_hold"
+    },
+    {
+      "time_s": 10.25,
+      "label": "lift_01"
+    },
+    {
+      "time_s": 10.5,
+      "label": "lift_02"
+    },
+    {
+      "time_s": 10.75,
+      "label": "lift_03"
+    },
+    {
+      "time_s": 11.0,
+      "label": "lift_04"
+    },
+    {
+      "time_s": 11.25,
+      "label": "lift_05"
+    },
+    {
+      "time_s": 11.5,
+      "label": "lift_06"
+    },
+    {
+      "time_s": 11.75,
+      "label": "lift_07"
+    },
+    {
+      "time_s": 12.0,
+      "label": "lift_08"
+    },
+    {
+      "time_s": 13.0,
+      "label": "lift_hold"
+    }
+  ],
+  "trial": {
+    "seed": 20261230,
+    "x_m": 0.023962849455359765,
+    "y_m": 0.02351387893515865,
+    "yaw_deg": -3.784690954400683,
+    "dx_m": 0.0,
+    "dy_m": 0.0,
+    "dyaw_deg": -0.0,
+    "reward": 0.38544265637072667,
+    "success": false,
+    "resting_height_m": 0.7798922441861753,
+    "final_lift_m": 3.9361036652252324e-10,
+    "peak_lift_m": 0.001167015699403362,
+    "min_hold_lift_m": 3.9361036652252324e-10,
+    "max_hold_speed_m_s": 6.741978944026048e-11,
+    "hold_bilateral_fraction": 0.0,
+    "prelift_bilateral_fraction": 0.0,
+    "lift_bilateral_fraction": 0.0,
+    "alignment_error_m": 0.036935552711437385
+  },
+  "lift": {
+    "commanded_height_m": 0.15,
+    "measured_height_gain_m": 0.001167015699403362,
+    "prelift_bilateral_contact_fraction": 0.0,
+    "both_hands_contact_fraction": 0.0,
+    "success": false
+  }
+}

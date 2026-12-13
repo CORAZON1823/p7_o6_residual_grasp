@@ -1,0 +1,47 @@
+schema_version: 1
+name: ar5_08_l
+composer_version: 0.1.0
+recipe_sha256: 9fa09e427280f4d28d775574f5d0f6b2716e0fed73d61403fed12f18f00102c3
+components:
+  arm:
+    name: arms/ar5_08
+    variant: left
+    sha256: 71220a669aa3a2c75f43b1b2d1de15890678116a48b4c63e63d7ee56f36f4d53
+artifacts:
+  urdf: workstation.urdf
+  mjcf: workstation.xml
+  urdf_sha256: 60cdbc885814f2145537f027ebeae3c89d948554183161ca721d4ac574ac2e01
+  mjcf_sha256: 90e18f21b44ea70bbf1b093a19a537361d85cfef64b445bcc76595b75a8e17b2
+joints:
+  arm:
+  - arm_AR5_5_08L_W4C4A6_joint_1
+  - arm_AR5_5_08L_W4C4A6_joint_2
+  - arm_AR5_5_08L_W4C4A6_joint_3
+  - arm_AR5_5_08L_W4C4A6_joint_4
+  - arm_AR5_5_08L_W4C4A6_joint_5
+  - arm_AR5_5_08L_W4C4A6_joint_6
+  - arm_AR5_5_08L_W4C4A6_joint_7
+mimic_joints:
+  arm: []
+frames:
+  arm:base_mount: arm_AR5_5_08L_W4C4A6_base
+  arm:tool0: arm_AR5_5_08L_W4C4A6_tcp
+ee_link: arm_AR5_5_08L_W4C4A6_tcp
+ee_links:
+  arm: arm_AR5_5_08L_W4C4A6_tcp
+base_link: arm_AR5_5_08L_W4C4A6_base
+default_gains:
+  arm:
+    stiffness: 1000.0
+    damping: 4.0
+gain_profiles:
+  arm:
+    default:
+      stiffness: 1000.0
+      damping: 4.0
+    joint:
+      stiffness: 1000.0
+      damping: 4.0
+    osc:
+      stiffness: 150.0
+      damping: 8.0
